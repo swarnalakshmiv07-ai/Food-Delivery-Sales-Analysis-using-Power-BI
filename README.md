@@ -1,5 +1,3 @@
-# Food-Delivery-Sales-Analysis-using-Power-BI
-
 # Project Overview
 
 This project analyzes food delivery operations using Power BI. The dataset contains customer, restaurant, delivery partner, and order information.
